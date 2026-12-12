@@ -1,0 +1,6 @@
+{
+  "name": "CareerMind",
+  "description": "Make your next career move your best one. Build a stronger resume, discover roles that fit, and prepare for every interview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

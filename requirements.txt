@@ -1,0 +1,10 @@
+Flask
+joblib
+scikit-learn==1.7.2
+numpy
+scipy
+pypdf
+python-docx
+easyocr
+Pillow
+PyMuPDF
